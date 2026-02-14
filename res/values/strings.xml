@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">FoxNav</string>
+    <string name="status_searching">Status: Searching for sensor...</string>
+    <string name="status_not_found">Status: Sensor not found.</string>
+    <string name="status_found">Status: Found! Connecting...</string>
+    <string name="status_connected">Status: Connected. Reading...</string>
+    <string name="status_disconnected">Status: Disconnected</string>
+    <string name="status_operational">Status: Operational</string>
+    <string name="status_error">Status: Connection error (%1$d)</string>
+    <string name="distance_placeholder">Distance: %1$.2f m</string>
+    <string name="distance_empty">Distance: --</string>
+
+    <string name="btn_connect">CONNECT</string>
+    <string name="btn_assist">ASSIST</string>
+    <string name="btn_where_to">WHERE TO?</string>
+    <string name="btn_my_position">MY POSITION</string>
+    <string name="btn_stop">STOP</string>
+
+    <string name="alert_none">Alert: NONE</string>
+    <string name="alert_active">Alert: ACTIVE</string>
+    <string name="alert_disabled">Alert: DISABLED</string>
+
+    <string name="tts_assist_activated">Obstacle assistance activated.</string>
+    <string name="tts_where_to">Where do you want to go?</string>
+    <string name="tts_destination_found">Destination found: %1$s</string>
+    <string name="tts_destination_not_found">Sorry, I couldn\'t find that destination.</string>
+    <string name="tts_emergency_location">Emergency! My current location is: %1$s</string>
+    <string name="tts_connected">Successfully connected to the sensor.</string>
+    <string name="tts_sensor_not_found">Sensor not found. Please check if it is turned on.</string>
+</resources>
