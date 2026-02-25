@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FoxNav2</string>
+    <string name="status_disconnected">Status: Disconnected</string>
+    <string name="alert_none">Alert: NONE</string>
+    <string name="distance_empty">-- m</string>
+    <string name="btn_connect">CONNECT</string>
+    <string name="btn_assist">START ASSIST</string>
+    <string name="btn_where_to">WHERE TO?</string>
+    <string name="btn_my_position">MY POSITION</string>
+    <string name="btn_stop">STOP EVERYTHING</string>
+</resources>
